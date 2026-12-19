@@ -1,0 +1,13 @@
+role_family,n_postings,n_remote,pct_remote
+Data Scientist,17,9,52.9
+Security,45,23,51.1
+Software Engineer,211,93,44.1
+DevOps / Cloud / SRE,57,21,36.8
+ML / AI Engineer,45,15,33.3
+Data Engineer,28,9,32.1
+QA / Test,31,4,12.9
+Data Analyst,10,1,10.0
+Mobile,14,1,7.1
+BI / Reporting,8,0,0.0
+Database,6,0,0.0
+IT / Support,8,0,0.0

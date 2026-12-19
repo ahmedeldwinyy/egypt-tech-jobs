@@ -1,0 +1,1486 @@
+{
+  "generated_at": "2026-12-18T02:36:10.236016+00:00",
+  "top_skills": [
+    {
+      "skill": "Python",
+      "category": "Programming language",
+      "n_postings": 206,
+      "pct_of_postings": 42.9
+    },
+    {
+      "skill": "AWS",
+      "category": "Cloud & DevOps",
+      "n_postings": 163,
+      "pct_of_postings": 34.0
+    },
+    {
+      "skill": "CI/CD",
+      "category": "Cloud & DevOps",
+      "n_postings": 158,
+      "pct_of_postings": 32.9
+    },
+    {
+      "skill": "SQL",
+      "category": "Programming language",
+      "n_postings": 138,
+      "pct_of_postings": 28.8
+    },
+    {
+      "skill": "Machine Learning",
+      "category": "Machine learning",
+      "n_postings": 115,
+      "pct_of_postings": 24.0
+    },
+    {
+      "skill": "JavaScript",
+      "category": "Programming language",
+      "n_postings": 113,
+      "pct_of_postings": 23.5
+    },
+    {
+      "skill": "Kubernetes",
+      "category": "Cloud & DevOps",
+      "n_postings": 111,
+      "pct_of_postings": 23.1
+    },
+    {
+      "skill": "Azure",
+      "category": "Cloud & DevOps",
+      "n_postings": 110,
+      "pct_of_postings": 22.9
+    },
+    {
+      "skill": "LLM",
+      "category": "LLM / GenAI",
+      "n_postings": 105,
+      "pct_of_postings": 21.9
+    },
+    {
+      "skill": "Git",
+      "category": "Cloud & DevOps",
+      "n_postings": 102,
+      "pct_of_postings": 21.3
+    }
+  ],
+  "salary_coverage": {
+    "postings": 480,
+    "with_salary": 137,
+    "pct": 28.5,
+    "by_source": [
+      {
+        "source": "talent_eg",
+        "n_postings": 292,
+        "n_with_salary": 22,
+        "pct_with_salary": 7.5,
+        "currencies": "USD,EGP,EUR"
+      },
+      {
+        "source": "weworkremotely",
+        "n_postings": 152,
+        "n_with_salary": 102,
+        "pct_with_salary": 67.1,
+        "currencies": "USD,GBP,EUR"
+      },
+      {
+        "source": "jobicy",
+        "n_postings": 12,
+        "n_with_salary": 3,
+        "pct_with_salary": 25.0,
+        "currencies": "USD"
+      },
+      {
+        "source": "workingnomads",
+        "n_postings": 10,
+        "n_with_salary": 0,
+        "pct_with_salary": 0.0,
+        "currencies": null
+      },
+      {
+        "source": "himalayas",
+        "n_postings": 9,
+        "n_with_salary": 8,
+        "pct_with_salary": 88.9,
+        "currencies": "USD"
+      },
+      {
+        "source": "hn_whoishiring",
+        "n_postings": 3,
+        "n_with_salary": 0,
+        "pct_with_salary": 0.0,
+        "currencies": null
+      },
+      {
+        "source": "remotive",
+        "n_postings": 1,
+        "n_with_salary": 1,
+        "pct_with_salary": 100.0,
+        "currencies": "USD"
+      },
+      {
+        "source": "remoteok",
+        "n_postings": 1,
+        "n_with_salary": 1,
+        "pct_with_salary": 100.0,
+        "currencies": "USD"
+      }
+    ]
+  },
+  "llm_trend": {
+    "first_month": "2026-07",
+    "first_pct": 30.4,
+    "first_n": 7,
+    "last_month": "2026-12",
+    "last_pct": 38.3,
+    "last_n": 102,
+    "months": [
+      {
+        "posted_month": "2026-07",
+        "n_postings": 23,
+        "n_llm_postings": 7,
+        "pct_llm": 30.4
+      },
+      {
+        "posted_month": "2026-08",
+        "n_postings": 18,
+        "n_llm_postings": 3,
+        "pct_llm": 16.7
+      },
+      {
+        "posted_month": "2026-09",
+        "n_postings": 20,
+        "n_llm_postings": 3,
+        "pct_llm": 15.0
+      },
+      {
+        "posted_month": "2026-11",
+        "n_postings": 78,
+        "n_llm_postings": 17,
+        "pct_llm": 21.8
+      },
+      {
+        "posted_month": "2026-12",
+        "n_postings": 266,
+        "n_llm_postings": 102,
+        "pct_llm": 38.3
+      }
+    ]
+  },
+  "city_concentration": {
+    "top_city": "Cairo",
+    "top_city_n": 159,
+    "top_city_pct": 52.1,
+    "top3_pct": 66.2,
+    "cities": [
+      {
+        "city": "Cairo",
+        "governorate": "Cairo",
+        "n_postings": 159,
+        "pct_of_egypt": 52.1
+      },
+      {
+        "city": "Alexandria",
+        "governorate": "Alexandria",
+        "n_postings": 22,
+        "pct_of_egypt": 7.2
+      },
+      {
+        "city": "New Cairo",
+        "governorate": "Cairo",
+        "n_postings": 21,
+        "pct_of_egypt": 6.9
+      },
+      {
+        "city": "6th of October",
+        "governorate": "Giza",
+        "n_postings": 8,
+        "pct_of_egypt": 2.6
+      },
+      {
+        "city": "Giza",
+        "governorate": "Giza",
+        "n_postings": 6,
+        "pct_of_egypt": 2.0
+      },
+      {
+        "city": "Maadi",
+        "governorate": "Cairo",
+        "n_postings": 6,
+        "pct_of_egypt": 2.0
+      },
+      {
+        "city": "Nasr City",
+        "governorate": "Cairo",
+        "n_postings": 4,
+        "pct_of_egypt": 1.3
+      },
+      {
+        "city": "Sheikh Zayed",
+        "governorate": "Giza",
+        "n_postings": 3,
+        "pct_of_egypt": 1.0
+      },
+      {
+        "city": "Heliopolis",
+        "governorate": "Cairo",
+        "n_postings": 2,
+        "pct_of_egypt": 0.7
+      },
+      {
+        "city": "Banha",
+        "governorate": "Qalyubia",
+        "n_postings": 1,
+        "pct_of_egypt": 0.3
+      },
+      {
+        "city": "Obour",
+        "governorate": "Qalyubia",
+        "n_postings": 1,
+        "pct_of_egypt": 0.3
+      }
+    ]
+  },
+  "salary_by_role": [
+    {
+      "role_family": "Data Scientist",
+      "n_with_salary": 10,
+      "mean_usd": 181999.0,
+      "median_usd": 190800.0,
+      "min_usd": 77600.0,
+      "max_usd": 313000.0
+    },
+    {
+      "role_family": "ML / AI Engineer",
+      "n_with_salary": 15,
+      "mean_usd": 171565.0,
+      "median_usd": 189308.0,
+      "min_usd": 2000.0,
+      "max_usd": 268084.0
+    },
+    {
+      "role_family": "Data Engineer",
+      "n_with_salary": 5,
+      "mean_usd": 148496.0,
+      "median_usd": 177185.0,
+      "min_usd": 62000.0,
+      "max_usd": 209496.0
+    },
+    {
+      "role_family": "DevOps / Cloud / SRE",
+      "n_with_salary": 14,
+      "mean_usd": 143550.0,
+      "median_usd": 160650.0,
+      "min_usd": 30000.0,
+      "max_usd": 290000.0
+    },
+    {
+      "role_family": "Software Engineer",
+      "n_with_salary": 68,
+      "mean_usd": 126220.0,
+      "median_usd": 159292.0,
+      "min_usd": 270.0,
+      "max_usd": 286700.0
+    },
+    {
+      "role_family": "Security",
+      "n_with_salary": 16,
+      "mean_usd": 119288.0,
+      "median_usd": 141959.0,
+      "min_usd": 2000.0,
+      "max_usd": 190800.0
+    },
+    {
+      "role_family": "Mobile",
+      "n_with_salary": 5,
+      "mean_usd": 113040.0,
+      "median_usd": 93600.0,
+      "min_usd": 93600.0,
+      "max_usd": 190800.0
+    },
+    {
+      "role_family": "QA / Test",
+      "n_with_salary": 3,
+      "mean_usd": 75656.0,
+      "median_usd": 21428.0,
+      "min_usd": 5539.0,
+      "max_usd": 200000.0
+    }
+  ],
+  "remote_by_role": [
+    {
+      "role_family": "Data Scientist",
+      "n_postings": 17,
+      "n_remote": 9,
+      "pct_remote": 52.9
+    },
+    {
+      "role_family": "Security",
+      "n_postings": 45,
+      "n_remote": 23,
+      "pct_remote": 51.1
+    },
+    {
+      "role_family": "Software Engineer",
+      "n_postings": 211,
+      "n_remote": 93,
+      "pct_remote": 44.1
+    },
+    {
+      "role_family": "DevOps / Cloud / SRE",
+      "n_postings": 57,
+      "n_remote": 21,
+      "pct_remote": 36.8
+    },
+    {
+      "role_family": "ML / AI Engineer",
+      "n_postings": 45,
+      "n_remote": 15,
+      "pct_remote": 33.3
+    },
+    {
+      "role_family": "Data Engineer",
+      "n_postings": 28,
+      "n_remote": 9,
+      "pct_remote": 32.1
+    },
+    {
+      "role_family": "QA / Test",
+      "n_postings": 31,
+      "n_remote": 4,
+      "pct_remote": 12.9
+    },
+    {
+      "role_family": "Data Analyst",
+      "n_postings": 10,
+      "n_remote": 1,
+      "pct_remote": 10.0
+    },
+    {
+      "role_family": "Mobile",
+      "n_postings": 14,
+      "n_remote": 1,
+      "pct_remote": 7.1
+    },
+    {
+      "role_family": "BI / Reporting",
+      "n_postings": 8,
+      "n_remote": 0,
+      "pct_remote": 0.0
+    },
+    {
+      "role_family": "Database",
+      "n_postings": 6,
+      "n_remote": 0,
+      "pct_remote": 0.0
+    },
+    {
+      "role_family": "IT / Support",
+      "n_postings": 8,
+      "n_remote": 0,
+      "pct_remote": 0.0
+    }
+  ],
+  "role_mix": [
+    {
+      "role_family": "Software Engineer",
+      "n_postings": 211,
+      "pct_of_all": 44.0,
+      "avg_skills_per_posting": 8.7,
+      "n_with_salary": 68
+    },
+    {
+      "role_family": "DevOps / Cloud / SRE",
+      "n_postings": 57,
+      "pct_of_all": 11.9,
+      "avg_skills_per_posting": 8.1,
+      "n_with_salary": 14
+    },
+    {
+      "role_family": "ML / AI Engineer",
+      "n_postings": 45,
+      "pct_of_all": 9.4,
+      "avg_skills_per_posting": 12.0,
+      "n_with_salary": 15
+    },
+    {
+      "role_family": "Security",
+      "n_postings": 45,
+      "pct_of_all": 9.4,
+      "avg_skills_per_posting": 4.5,
+      "n_with_salary": 16
+    },
+    {
+      "role_family": "QA / Test",
+      "n_postings": 31,
+      "pct_of_all": 6.5,
+      "avg_skills_per_posting": 5.3,
+      "n_with_salary": 3
+    },
+    {
+      "role_family": "Data Engineer",
+      "n_postings": 28,
+      "pct_of_all": 5.8,
+      "avg_skills_per_posting": 10.3,
+      "n_with_salary": 5
+    },
+    {
+      "role_family": "Data Scientist",
+      "n_postings": 17,
+      "pct_of_all": 3.5,
+      "avg_skills_per_posting": 8.6,
+      "n_with_salary": 10
+    },
+    {
+      "role_family": "Mobile",
+      "n_postings": 14,
+      "pct_of_all": 2.9,
+      "avg_skills_per_posting": 6.6,
+      "n_with_salary": 5
+    },
+    {
+      "role_family": "Data Analyst",
+      "n_postings": 10,
+      "pct_of_all": 2.1,
+      "avg_skills_per_posting": 4.1,
+      "n_with_salary": 1
+    },
+    {
+      "role_family": "BI / Reporting",
+      "n_postings": 8,
+      "pct_of_all": 1.7,
+      "avg_skills_per_posting": 5.3,
+      "n_with_salary": 0
+    },
+    {
+      "role_family": "IT / Support",
+      "n_postings": 8,
+      "pct_of_all": 1.7,
+      "avg_skills_per_posting": 0.8,
+      "n_with_salary": 0
+    },
+    {
+      "role_family": "Database",
+      "n_postings": 6,
+      "pct_of_all": 1.3,
+      "avg_skills_per_posting": 3.5,
+      "n_with_salary": 0
+    }
+  ],
+  "top_skill_pairs": [
+    {
+      "skill_a": "AWS",
+      "skill_b": "Python",
+      "n_postings": 104
+    },
+    {
+      "skill_a": "CI/CD",
+      "skill_b": "Python",
+      "n_postings": 93
+    },
+    {
+      "skill_a": "Machine Learning",
+      "skill_b": "Python",
+      "n_postings": 88
+    },
+    {
+      "skill_a": "AWS",
+      "skill_b": "CI/CD",
+      "n_postings": 87
+    },
+    {
+      "skill_a": "LLM",
+      "skill_b": "Python",
+      "n_postings": 85
+    },
+    {
+      "skill_a": "AWS",
+      "skill_b": "Kubernetes",
+      "n_postings": 80
+    },
+    {
+      "skill_a": "AWS",
+      "skill_b": "Azure",
+      "n_postings": 78
+    },
+    {
+      "skill_a": "CI/CD",
+      "skill_b": "Kubernetes",
+      "n_postings": 78
+    },
+    {
+      "skill_a": "Python",
+      "skill_b": "SQL",
+      "n_postings": 78
+    },
+    {
+      "skill_a": "Kubernetes",
+      "skill_b": "Python",
+      "n_postings": 77
+    }
+  ],
+  "python_sql": [
+    {
+      "role_family": "Data Scientist",
+      "n_postings": 17,
+      "n_python": 15,
+      "n_sql": 14,
+      "n_both": 14,
+      "pct_both": 82.4
+    },
+    {
+      "role_family": "Data Engineer",
+      "n_postings": 27,
+      "n_python": 19,
+      "n_sql": 21,
+      "n_both": 14,
+      "pct_both": 51.9
+    },
+    {
+      "role_family": "Data Analyst",
+      "n_postings": 8,
+      "n_python": 3,
+      "n_sql": 5,
+      "n_both": 2,
+      "pct_both": 25.0
+    },
+    {
+      "role_family": "ML / AI Engineer",
+      "n_postings": 45,
+      "n_python": 35,
+      "n_sql": 13,
+      "n_both": 10,
+      "pct_both": 22.2
+    },
+    {
+      "role_family": "Database",
+      "n_postings": 6,
+      "n_python": 1,
+      "n_sql": 3,
+      "n_both": 1,
+      "pct_both": 16.7
+    },
+    {
+      "role_family": "Software Engineer",
+      "n_postings": 198,
+      "n_python": 77,
+      "n_sql": 59,
+      "n_both": 31,
+      "pct_both": 15.7
+    },
+    {
+      "role_family": "BI / Reporting",
+      "n_postings": 8,
+      "n_python": 1,
+      "n_sql": 5,
+      "n_both": 1,
+      "pct_both": 12.5
+    },
+    {
+      "role_family": "DevOps / Cloud / SRE",
+      "n_postings": 54,
+      "n_python": 30,
+      "n_sql": 7,
+      "n_both": 4,
+      "pct_both": 7.4
+    },
+    {
+      "role_family": "QA / Test",
+      "n_postings": 25,
+      "n_python": 5,
+      "n_sql": 8,
+      "n_both": 1,
+      "pct_both": 4.0
+    },
+    {
+      "role_family": "Security",
+      "n_postings": 31,
+      "n_python": 19,
+      "n_sql": 1,
+      "n_both": 0,
+      "pct_both": 0.0
+    },
+    {
+      "role_family": "Mobile",
+      "n_postings": 14,
+      "n_python": 1,
+      "n_sql": 0,
+      "n_both": 0,
+      "pct_both": 0.0
+    }
+  ],
+  "top_companies": [
+    {
+      "company_display": "Reddit",
+      "n_postings": 17,
+      "role_families": "Data Scientist, ML / AI Engineer, Mobile, Security, Software Engineer",
+      "cities": "Remote"
+    },
+    {
+      "company_display": "Sezzle",
+      "n_postings": 15,
+      "role_families": "DevOps / Cloud / SRE, Security, Software Engineer",
+      "cities": "Remote"
+    },
+    {
+      "company_display": "Coca-Cola HBC",
+      "n_postings": 13,
+      "role_families": "BI / Reporting, Data Analyst, Data Engineer, Data Scientist, Database, ML / AI Engineer, QA / Test, Security, Software Engineer",
+      "cities": "Alexandria, Cairo, New Cairo"
+    },
+    {
+      "company_display": "M\u00fcller`s Solutions",
+      "n_postings": 13,
+      "role_families": "Data Analyst, Data Engineer, Database, DevOps / Cloud / SRE, ML / AI Engineer, Mobile, Software Engineer",
+      "cities": "Cairo"
+    },
+    {
+      "company_display": "GitLab",
+      "n_postings": 12,
+      "role_families": "Data Scientist, ML / AI Engineer, Software Engineer",
+      "cities": "Remote"
+    },
+    {
+      "company_display": "Bask Health",
+      "n_postings": 10,
+      "role_families": "ML / AI Engineer, Software Engineer",
+      "cities": "Unknown"
+    },
+    {
+      "company_display": "Booz Allen",
+      "n_postings": 10,
+      "role_families": "Data Analyst, Data Engineer, Data Scientist, DevOps / Cloud / SRE, ML / AI Engineer, Security, Software Engineer",
+      "cities": "Alexandria"
+    },
+    {
+      "company_display": "Integrant",
+      "n_postings": 10,
+      "role_families": "Data Engineer, DevOps / Cloud / SRE, ML / AI Engineer, QA / Test, Security, Software Engineer",
+      "cities": "Cairo, Maadi"
+    },
+    {
+      "company_display": "Pinterest",
+      "n_postings": 10,
+      "role_families": "Data Engineer, ML / AI Engineer, Software Engineer",
+      "cities": "Remote"
+    },
+    {
+      "company_display": "SSC HR Solutions",
+      "n_postings": 10,
+      "role_families": "BI / Reporting, Data Engineer, DevOps / Cloud / SRE, ML / AI Engineer, Mobile, QA / Test, Security, Software Engineer",
+      "cities": "Cairo, New Cairo, Sheikh Zayed"
+    }
+  ],
+  "monthly_volume": [
+    {
+      "posted_month": "2022-09",
+      "n_postings": 1,
+      "n_local": 1,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2024-12",
+      "n_postings": 3,
+      "n_local": 3,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2025-02",
+      "n_postings": 1,
+      "n_local": 1,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2025-04",
+      "n_postings": 2,
+      "n_local": 2,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2025-05",
+      "n_postings": 7,
+      "n_local": 7,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2025-07",
+      "n_postings": 2,
+      "n_local": 2,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2025-08",
+      "n_postings": 1,
+      "n_local": 1,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2025-09",
+      "n_postings": 5,
+      "n_local": 5,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2025-10",
+      "n_postings": 1,
+      "n_local": 1,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2025-11",
+      "n_postings": 1,
+      "n_local": 1,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2025-12",
+      "n_postings": 1,
+      "n_local": 1,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2026-01",
+      "n_postings": 3,
+      "n_local": 3,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2026-02",
+      "n_postings": 5,
+      "n_local": 5,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2026-03",
+      "n_postings": 9,
+      "n_local": 9,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2026-04",
+      "n_postings": 4,
+      "n_local": 4,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2026-05",
+      "n_postings": 3,
+      "n_local": 3,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2026-06",
+      "n_postings": 13,
+      "n_local": 13,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2026-07",
+      "n_postings": 23,
+      "n_local": 23,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2026-08",
+      "n_postings": 18,
+      "n_local": 18,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2026-09",
+      "n_postings": 20,
+      "n_local": 20,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2026-10",
+      "n_postings": 13,
+      "n_local": 13,
+      "n_remote": 0
+    },
+    {
+      "posted_month": "2026-11",
+      "n_postings": 78,
+      "n_local": 73,
+      "n_remote": 5
+    },
+    {
+      "posted_month": "2026-12",
+      "n_postings": 266,
+      "n_local": 96,
+      "n_remote": 170
+    }
+  ],
+  "seniority": [
+    {
+      "role_family": "BI / Reporting",
+      "seniority": "Senior",
+      "n_postings": 4,
+      "pct_within_family": 57.1
+    },
+    {
+      "role_family": "BI / Reporting",
+      "seniority": "Unspecified",
+      "n_postings": 3,
+      "pct_within_family": 42.9
+    },
+    {
+      "role_family": "Data Analyst",
+      "seniority": "Unspecified",
+      "n_postings": 9,
+      "pct_within_family": 100.0
+    },
+    {
+      "role_family": "Data Engineer",
+      "seniority": "Lead",
+      "n_postings": 9,
+      "pct_within_family": 33.3
+    },
+    {
+      "role_family": "Data Engineer",
+      "seniority": "Senior",
+      "n_postings": 8,
+      "pct_within_family": 29.6
+    },
+    {
+      "role_family": "Data Engineer",
+      "seniority": "Unspecified",
+      "n_postings": 8,
+      "pct_within_family": 29.6
+    },
+    {
+      "role_family": "Data Engineer",
+      "seniority": "Manager",
+      "n_postings": 2,
+      "pct_within_family": 7.4
+    },
+    {
+      "role_family": "Data Scientist",
+      "seniority": "Senior",
+      "n_postings": 9,
+      "pct_within_family": 56.3
+    },
+    {
+      "role_family": "Data Scientist",
+      "seniority": "Unspecified",
+      "n_postings": 4,
+      "pct_within_family": 25.0
+    },
+    {
+      "role_family": "Data Scientist",
+      "seniority": "Lead",
+      "n_postings": 3,
+      "pct_within_family": 18.8
+    },
+    {
+      "role_family": "Database",
+      "seniority": "Senior",
+      "n_postings": 4,
+      "pct_within_family": 66.7
+    },
+    {
+      "role_family": "Database",
+      "seniority": "Unspecified",
+      "n_postings": 2,
+      "pct_within_family": 33.3
+    },
+    {
+      "role_family": "DevOps / Cloud / SRE",
+      "seniority": "Senior",
+      "n_postings": 26,
+      "pct_within_family": 45.6
+    },
+    {
+      "role_family": "DevOps / Cloud / SRE",
+      "seniority": "Unspecified",
+      "n_postings": 17,
+      "pct_within_family": 29.8
+    },
+    {
+      "role_family": "DevOps / Cloud / SRE",
+      "seniority": "Lead",
+      "n_postings": 7,
+      "pct_within_family": 12.3
+    },
+    {
+      "role_family": "DevOps / Cloud / SRE",
+      "seniority": "Manager",
+      "n_postings": 4,
+      "pct_within_family": 7.0
+    },
+    {
+      "role_family": "DevOps / Cloud / SRE",
+      "seniority": "Junior",
+      "n_postings": 3,
+      "pct_within_family": 5.3
+    },
+    {
+      "role_family": "IT / Support",
+      "seniority": "Unspecified",
+      "n_postings": 7,
+      "pct_within_family": 100.0
+    },
+    {
+      "role_family": "ML / AI Engineer",
+      "seniority": "Unspecified",
+      "n_postings": 19,
+      "pct_within_family": 43.2
+    },
+    {
+      "role_family": "ML / AI Engineer",
+      "seniority": "Senior",
+      "n_postings": 13,
+      "pct_within_family": 29.5
+    },
+    {
+      "role_family": "ML / AI Engineer",
+      "seniority": "Lead",
+      "n_postings": 7,
+      "pct_within_family": 15.9
+    },
+    {
+      "role_family": "ML / AI Engineer",
+      "seniority": "Manager",
+      "n_postings": 3,
+      "pct_within_family": 6.8
+    },
+    {
+      "role_family": "ML / AI Engineer",
+      "seniority": "Intern",
+      "n_postings": 2,
+      "pct_within_family": 4.5
+    },
+    {
+      "role_family": "Mobile",
+      "seniority": "Unspecified",
+      "n_postings": 8,
+      "pct_within_family": 61.5
+    },
+    {
+      "role_family": "Mobile",
+      "seniority": "Senior",
+      "n_postings": 5,
+      "pct_within_family": 38.5
+    },
+    {
+      "role_family": "QA / Test",
+      "seniority": "Senior",
+      "n_postings": 20,
+      "pct_within_family": 69.0
+    },
+    {
+      "role_family": "QA / Test",
+      "seniority": "Unspecified",
+      "n_postings": 6,
+      "pct_within_family": 20.7
+    },
+    {
+      "role_family": "QA / Test",
+      "seniority": "Lead",
+      "n_postings": 3,
+      "pct_within_family": 10.3
+    },
+    {
+      "role_family": "Security",
+      "seniority": "Unspecified",
+      "n_postings": 17,
+      "pct_within_family": 37.8
+    },
+    {
+      "role_family": "Security",
+      "seniority": "Lead",
+      "n_postings": 11,
+      "pct_within_family": 24.4
+    },
+    {
+      "role_family": "Security",
+      "seniority": "Senior",
+      "n_postings": 10,
+      "pct_within_family": 22.2
+    },
+    {
+      "role_family": "Security",
+      "seniority": "Manager",
+      "n_postings": 7,
+      "pct_within_family": 15.6
+    },
+    {
+      "role_family": "Software Engineer",
+      "seniority": "Senior",
+      "n_postings": 79,
+      "pct_within_family": 37.6
+    },
+    {
+      "role_family": "Software Engineer",
+      "seniority": "Unspecified",
+      "n_postings": 60,
+      "pct_within_family": 28.6
+    },
+    {
+      "role_family": "Software Engineer",
+      "seniority": "Lead",
+      "n_postings": 44,
+      "pct_within_family": 21.0
+    },
+    {
+      "role_family": "Software Engineer",
+      "seniority": "Manager",
+      "n_postings": 15,
+      "pct_within_family": 7.1
+    },
+    {
+      "role_family": "Software Engineer",
+      "seniority": "Junior",
+      "n_postings": 10,
+      "pct_within_family": 4.8
+    },
+    {
+      "role_family": "Software Engineer",
+      "seniority": "Mid",
+      "n_postings": 2,
+      "pct_within_family": 1.0
+    }
+  ],
+  "remote_vs_local_skills": [
+    {
+      "skill": "A/B Testing",
+      "n_local": 11,
+      "n_remote": 46,
+      "pct_local": 3.6,
+      "pct_remote": 26.3
+    },
+    {
+      "skill": "Python",
+      "n_local": 108,
+      "n_remote": 98,
+      "pct_local": 35.4,
+      "pct_remote": 56.0
+    },
+    {
+      "skill": "LLM",
+      "n_local": 46,
+      "n_remote": 59,
+      "pct_local": 15.1,
+      "pct_remote": 33.7
+    },
+    {
+      "skill": "AWS",
+      "n_local": 88,
+      "n_remote": 75,
+      "pct_local": 28.9,
+      "pct_remote": 42.9
+    },
+    {
+      "skill": "Go",
+      "n_local": 5,
+      "n_remote": 27,
+      "pct_local": 1.6,
+      "pct_remote": 15.4
+    },
+    {
+      "skill": "Machine Learning",
+      "n_local": 58,
+      "n_remote": 57,
+      "pct_local": 19.0,
+      "pct_remote": 32.6
+    },
+    {
+      "skill": "TypeScript",
+      "n_local": 46,
+      "n_remote": 49,
+      "pct_local": 15.1,
+      "pct_remote": 28.0
+    },
+    {
+      "skill": "AI Agents",
+      "n_local": 34,
+      "n_remote": 41,
+      "pct_local": 11.1,
+      "pct_remote": 23.4
+    },
+    {
+      "skill": "React Native",
+      "n_local": 7,
+      "n_remote": 22,
+      "pct_local": 2.3,
+      "pct_remote": 12.6
+    },
+    {
+      "skill": "Kubernetes",
+      "n_local": 60,
+      "n_remote": 51,
+      "pct_local": 19.7,
+      "pct_remote": 29.1
+    },
+    {
+      "skill": "Snowflake",
+      "n_local": 7,
+      "n_remote": 18,
+      "pct_local": 2.3,
+      "pct_remote": 10.3
+    },
+    {
+      "skill": "Elasticsearch",
+      "n_local": 9,
+      "n_remote": 18,
+      "pct_local": 3.0,
+      "pct_remote": 10.3
+    },
+    {
+      "skill": "Rust",
+      "n_local": 4,
+      "n_remote": 15,
+      "pct_local": 1.3,
+      "pct_remote": 8.6
+    },
+    {
+      "skill": "Apache Spark",
+      "n_local": 21,
+      "n_remote": 23,
+      "pct_local": 6.9,
+      "pct_remote": 13.1
+    },
+    {
+      "skill": "Ruby",
+      "n_local": 3,
+      "n_remote": 12,
+      "pct_local": 1.0,
+      "pct_remote": 6.9
+    },
+    {
+      "skill": "Scala",
+      "n_local": 6,
+      "n_remote": 13,
+      "pct_local": 2.0,
+      "pct_remote": 7.4
+    },
+    {
+      "skill": "PostgreSQL",
+      "n_local": 52,
+      "n_remote": 38,
+      "pct_local": 17.0,
+      "pct_remote": 21.7
+    },
+    {
+      "skill": "Terraform",
+      "n_local": 28,
+      "n_remote": 24,
+      "pct_local": 9.2,
+      "pct_remote": 13.7
+    },
+    {
+      "skill": "GCP",
+      "n_local": 44,
+      "n_remote": 33,
+      "pct_local": 14.4,
+      "pct_remote": 18.9
+    },
+    {
+      "skill": "C++",
+      "n_local": 12,
+      "n_remote": 14,
+      "pct_local": 3.9,
+      "pct_remote": 8.0
+    }
+  ],
+  "skills_by_family": [
+    {
+      "role_family": "BI / Reporting",
+      "skill": "Power BI",
+      "n_postings": 5
+    },
+    {
+      "role_family": "BI / Reporting",
+      "skill": "SQL",
+      "n_postings": 5
+    },
+    {
+      "role_family": "BI / Reporting",
+      "skill": "Azure",
+      "n_postings": 3
+    },
+    {
+      "role_family": "BI / Reporting",
+      "skill": "AWS",
+      "n_postings": 2
+    },
+    {
+      "role_family": "BI / Reporting",
+      "skill": "Data Modeling",
+      "n_postings": 2
+    },
+    {
+      "role_family": "Data Analyst",
+      "skill": "SQL",
+      "n_postings": 5
+    },
+    {
+      "role_family": "Data Analyst",
+      "skill": "Excel",
+      "n_postings": 3
+    },
+    {
+      "role_family": "Data Analyst",
+      "skill": "Python",
+      "n_postings": 3
+    },
+    {
+      "role_family": "Data Analyst",
+      "skill": "Airflow",
+      "n_postings": 2
+    },
+    {
+      "role_family": "Data Analyst",
+      "skill": "Apache Spark",
+      "n_postings": 2
+    },
+    {
+      "role_family": "Data Engineer",
+      "skill": "SQL",
+      "n_postings": 21
+    },
+    {
+      "role_family": "Data Engineer",
+      "skill": "Python",
+      "n_postings": 19
+    },
+    {
+      "role_family": "Data Engineer",
+      "skill": "ETL",
+      "n_postings": 17
+    },
+    {
+      "role_family": "Data Engineer",
+      "skill": "Data Modeling",
+      "n_postings": 13
+    },
+    {
+      "role_family": "Data Engineer",
+      "skill": "Machine Learning",
+      "n_postings": 12
+    },
+    {
+      "role_family": "Data Scientist",
+      "skill": "Python",
+      "n_postings": 15
+    },
+    {
+      "role_family": "Data Scientist",
+      "skill": "SQL",
+      "n_postings": 14
+    },
+    {
+      "role_family": "Data Scientist",
+      "skill": "Statistics",
+      "n_postings": 14
+    },
+    {
+      "role_family": "Data Scientist",
+      "skill": "Machine Learning",
+      "n_postings": 13
+    },
+    {
+      "role_family": "Data Scientist",
+      "skill": "A/B Testing",
+      "n_postings": 7
+    },
+    {
+      "role_family": "Database",
+      "skill": "Oracle DB",
+      "n_postings": 4
+    },
+    {
+      "role_family": "Database",
+      "skill": "SQL",
+      "n_postings": 3
+    },
+    {
+      "role_family": "Database",
+      "skill": "AWS",
+      "n_postings": 2
+    },
+    {
+      "role_family": "Database",
+      "skill": "Azure",
+      "n_postings": 2
+    },
+    {
+      "role_family": "Database",
+      "skill": "Linux",
+      "n_postings": 2
+    },
+    {
+      "role_family": "DevOps / Cloud / SRE",
+      "skill": "CI/CD",
+      "n_postings": 36
+    },
+    {
+      "role_family": "DevOps / Cloud / SRE",
+      "skill": "Kubernetes",
+      "n_postings": 32
+    },
+    {
+      "role_family": "DevOps / Cloud / SRE",
+      "skill": "Python",
+      "n_postings": 30
+    },
+    {
+      "role_family": "DevOps / Cloud / SRE",
+      "skill": "Terraform",
+      "n_postings": 27
+    },
+    {
+      "role_family": "DevOps / Cloud / SRE",
+      "skill": "AWS",
+      "n_postings": 25
+    },
+    {
+      "role_family": "IT / Support",
+      "skill": "SQL",
+      "n_postings": 2
+    },
+    {
+      "role_family": "IT / Support",
+      "skill": "Excel",
+      "n_postings": 1
+    },
+    {
+      "role_family": "IT / Support",
+      "skill": "Java",
+      "n_postings": 1
+    },
+    {
+      "role_family": "IT / Support",
+      "skill": "Linux",
+      "n_postings": 1
+    },
+    {
+      "role_family": "IT / Support",
+      "skill": "Oracle DB",
+      "n_postings": 1
+    },
+    {
+      "role_family": "ML / AI Engineer",
+      "skill": "Machine Learning",
+      "n_postings": 35
+    },
+    {
+      "role_family": "ML / AI Engineer",
+      "skill": "Python",
+      "n_postings": 35
+    },
+    {
+      "role_family": "ML / AI Engineer",
+      "skill": "LLM",
+      "n_postings": 30
+    },
+    {
+      "role_family": "ML / AI Engineer",
+      "skill": "AWS",
+      "n_postings": 21
+    },
+    {
+      "role_family": "ML / AI Engineer",
+      "skill": "RAG",
+      "n_postings": 19
+    },
+    {
+      "role_family": "Mobile",
+      "skill": "Android",
+      "n_postings": 11
+    },
+    {
+      "role_family": "Mobile",
+      "skill": "REST API",
+      "n_postings": 7
+    },
+    {
+      "role_family": "Mobile",
+      "skill": "iOS",
+      "n_postings": 7
+    },
+    {
+      "role_family": "Mobile",
+      "skill": "CI/CD",
+      "n_postings": 6
+    },
+    {
+      "role_family": "Mobile",
+      "skill": "Git",
+      "n_postings": 6
+    },
+    {
+      "role_family": "QA / Test",
+      "skill": "Test Automation",
+      "n_postings": 16
+    },
+    {
+      "role_family": "QA / Test",
+      "skill": "Jira",
+      "n_postings": 12
+    },
+    {
+      "role_family": "QA / Test",
+      "skill": "Agile",
+      "n_postings": 11
+    },
+    {
+      "role_family": "QA / Test",
+      "skill": "CI/CD",
+      "n_postings": 10
+    },
+    {
+      "role_family": "QA / Test",
+      "skill": "Selenium",
+      "n_postings": 9
+    },
+    {
+      "role_family": "Security",
+      "skill": "Python",
+      "n_postings": 19
+    },
+    {
+      "role_family": "Security",
+      "skill": "AWS",
+      "n_postings": 17
+    },
+    {
+      "role_family": "Security",
+      "skill": "AI Agents",
+      "n_postings": 15
+    },
+    {
+      "role_family": "Security",
+      "skill": "LLM",
+      "n_postings": 13
+    },
+    {
+      "role_family": "Security",
+      "skill": "Kubernetes",
+      "n_postings": 11
+    },
+    {
+      "role_family": "Software Engineer",
+      "skill": "AWS",
+      "n_postings": 84
+    },
+    {
+      "role_family": "Software Engineer",
+      "skill": "JavaScript",
+      "n_postings": 82
+    },
+    {
+      "role_family": "Software Engineer",
+      "skill": "Python",
+      "n_postings": 77
+    },
+    {
+      "role_family": "Software Engineer",
+      "skill": "CI/CD",
+      "n_postings": 76
+    },
+    {
+      "role_family": "Software Engineer",
+      "skill": "React",
+      "n_postings": 76
+    }
+  ]
+}

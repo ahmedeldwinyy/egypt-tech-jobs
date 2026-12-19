@@ -1,0 +1,26 @@
+skill,category,n_postings,pct_of_postings
+Python,Programming language,206,42.9
+AWS,Cloud & DevOps,163,34.0
+CI/CD,Cloud & DevOps,158,32.9
+SQL,Programming language,138,28.8
+Machine Learning,Machine learning,115,24.0
+JavaScript,Programming language,113,23.5
+Kubernetes,Cloud & DevOps,111,23.1
+Azure,Cloud & DevOps,110,22.9
+LLM,LLM / GenAI,105,21.9
+Git,Cloud & DevOps,102,21.3
+Agile,Process & collaboration,97,20.2
+React,Web & backend framework,97,20.2
+TypeScript,Programming language,95,19.8
+PostgreSQL,Database,90,18.8
+Java,Programming language,81,16.9
+GCP,Cloud & DevOps,77,16.0
+AI Agents,LLM / GenAI,75,15.6
+REST API,Web & backend framework,75,15.6
+Docker,Cloud & DevOps,69,14.4
+MySQL,Database,58,12.1
+A/B Testing,Machine learning,57,11.9
+Terraform,Cloud & DevOps,52,10.8
+Test Automation,Testing & QA,52,10.8
+Apache Spark,Data engineering / BI,44,9.2
+Generative AI,LLM / GenAI,43,9.0

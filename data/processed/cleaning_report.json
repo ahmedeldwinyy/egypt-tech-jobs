@@ -1,0 +1,39 @@
+{
+  "raw_rows": 962,
+  "dropped": {
+    "non_tech_role": 232,
+    "unclassified_title": 236
+  },
+  "duplicates_removed": 14,
+  "generated_at": "2026-12-18T02:36:05.082240+00:00",
+  "kept_rows": 480,
+  "by_source": {
+    "talent_eg": 292,
+    "weworkremotely": 152,
+    "jobicy": 12,
+    "workingnomads": 10,
+    "himalayas": 9,
+    "hn_whoishiring": 3,
+    "remoteok": 1,
+    "remotive": 1
+  },
+  "by_role_family": {
+    "Software Engineer": 211,
+    "DevOps / Cloud / SRE": 57,
+    "ML / AI Engineer": 45,
+    "Security": 45,
+    "QA / Test": 31,
+    "Data Engineer": 28,
+    "Data Scientist": 17,
+    "Mobile": 14,
+    "Data Analyst": 10,
+    "BI / Reporting": 8,
+    "IT / Support": 8,
+    "Database": 6
+  },
+  "salary_coverage": 0.2854,
+  "date_range": {
+    "min": "2022-09-06",
+    "max": "2026-12-18"
+  }
+}

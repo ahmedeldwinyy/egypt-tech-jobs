@@ -1,0 +1,61 @@
+role_family,skill,n_postings
+BI / Reporting,Power BI,5
+BI / Reporting,SQL,5
+BI / Reporting,Azure,3
+BI / Reporting,AWS,2
+BI / Reporting,Data Modeling,2
+Data Analyst,SQL,5
+Data Analyst,Excel,3
+Data Analyst,Python,3
+Data Analyst,Airflow,2
+Data Analyst,Apache Spark,2
+Data Engineer,SQL,21
+Data Engineer,Python,19
+Data Engineer,ETL,17
+Data Engineer,Data Modeling,13
+Data Engineer,Machine Learning,12
+Data Scientist,Python,15
+Data Scientist,SQL,14
+Data Scientist,Statistics,14
+Data Scientist,Machine Learning,13
+Data Scientist,A/B Testing,7
+Database,Oracle DB,4
+Database,SQL,3
+Database,AWS,2
+Database,Azure,2
+Database,Linux,2
+DevOps / Cloud / SRE,CI/CD,36
+DevOps / Cloud / SRE,Kubernetes,32
+DevOps / Cloud / SRE,Python,30
+DevOps / Cloud / SRE,Terraform,27
+DevOps / Cloud / SRE,AWS,25
+IT / Support,SQL,2
+IT / Support,Excel,1
+IT / Support,Java,1
+IT / Support,Linux,1
+IT / Support,Oracle DB,1
+ML / AI Engineer,Machine Learning,35
+ML / AI Engineer,Python,35
+ML / AI Engineer,LLM,30
+ML / AI Engineer,AWS,21
+ML / AI Engineer,RAG,19
+Mobile,Android,11
+Mobile,REST API,7
+Mobile,iOS,7
+Mobile,CI/CD,6
+Mobile,Git,6
+QA / Test,Test Automation,16
+QA / Test,Jira,12
+QA / Test,Agile,11
+QA / Test,CI/CD,10
+QA / Test,Selenium,9
+Security,Python,19
+Security,AWS,17
+Security,AI Agents,15
+Security,LLM,13
+Security,Kubernetes,11
+Software Engineer,AWS,84
+Software Engineer,JavaScript,82
+Software Engineer,Python,77
+Software Engineer,CI/CD,76
+Software Engineer,React,76

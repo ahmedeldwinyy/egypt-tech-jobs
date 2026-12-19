@@ -1,0 +1,11 @@
+# Pipeline (collection + cleaning + analysis + charts)
+pandas>=2.0
+requests>=2.28
+beautifulsoup4>=4.12
+matplotlib>=3.7
+
+# Dashboard only (the pipeline runs without it)
+streamlit>=1.30
+
+# Tests
+pytest>=7.4

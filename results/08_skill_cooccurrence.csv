@@ -1,0 +1,21 @@
+skill_a,skill_b,n_postings
+AWS,Python,104
+CI/CD,Python,93
+Machine Learning,Python,88
+AWS,CI/CD,87
+LLM,Python,85
+AWS,Kubernetes,80
+AWS,Azure,78
+CI/CD,Kubernetes,78
+Python,SQL,78
+Kubernetes,Python,77
+CI/CD,Git,71
+AWS,GCP,68
+AWS,LLM,66
+React,TypeScript,66
+JavaScript,React,62
+AWS,SQL,60
+Git,Python,60
+Azure,CI/CD,59
+Azure,Python,59
+JavaScript,TypeScript,59

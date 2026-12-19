@@ -1,0 +1,242 @@
+{
+  "_comment": "Search terms used by the collector. 'pages' is the maximum number of result pages requested per (query, location) pair; the collector stops early when a page returns no new postings.",
+  "egypt_queries": [
+    {
+      "q": "data analyst",
+      "location": "Egypt",
+      "pages": 4
+    },
+    {
+      "q": "data scientist",
+      "location": "Egypt",
+      "pages": 4
+    },
+    {
+      "q": "data engineer",
+      "location": "Egypt",
+      "pages": 4
+    },
+    {
+      "q": "machine learning",
+      "location": "Egypt",
+      "pages": 4
+    },
+    {
+      "q": "artificial intelligence",
+      "location": "Egypt",
+      "pages": 4
+    },
+    {
+      "q": "business intelligence",
+      "location": "Egypt",
+      "pages": 3
+    },
+    {
+      "q": "software engineer",
+      "location": "Egypt",
+      "pages": 4
+    },
+    {
+      "q": "backend developer",
+      "location": "Egypt",
+      "pages": 3
+    },
+    {
+      "q": "frontend developer",
+      "location": "Egypt",
+      "pages": 3
+    },
+    {
+      "q": "full stack developer",
+      "location": "Egypt",
+      "pages": 3
+    },
+    {
+      "q": "web developer",
+      "location": "Egypt",
+      "pages": 3
+    },
+    {
+      "q": "mobile developer",
+      "location": "Egypt",
+      "pages": 3
+    },
+    {
+      "q": "android developer",
+      "location": "Egypt",
+      "pages": 2
+    },
+    {
+      "q": "ios developer",
+      "location": "Egypt",
+      "pages": 2
+    },
+    {
+      "q": "python developer",
+      "location": "Egypt",
+      "pages": 3
+    },
+    {
+      "q": "java developer",
+      "location": "Egypt",
+      "pages": 2
+    },
+    {
+      "q": "devops",
+      "location": "Egypt",
+      "pages": 3
+    },
+    {
+      "q": "cloud engineer",
+      "location": "Egypt",
+      "pages": 2
+    },
+    {
+      "q": "qa engineer",
+      "location": "Egypt",
+      "pages": 3
+    },
+    {
+      "q": "test engineer",
+      "location": "Egypt",
+      "pages": 2
+    },
+    {
+      "q": "database administrator",
+      "location": "Egypt",
+      "pages": 2
+    },
+    {
+      "q": "cybersecurity",
+      "location": "Egypt",
+      "pages": 2
+    },
+    {
+      "q": "nlp",
+      "location": "Egypt",
+      "pages": 2
+    },
+    {
+      "q": "computer vision",
+      "location": "Egypt",
+      "pages": 2
+    },
+    {
+      "q": "mlops",
+      "location": "Egypt",
+      "pages": 2
+    },
+    {
+      "q": "analytics engineer",
+      "location": "Egypt",
+      "pages": 2
+    }
+  ],
+  "city_probe_queries": [
+    {
+      "q": "data",
+      "location": "Cairo",
+      "pages": 2
+    },
+    {
+      "q": "developer",
+      "location": "Cairo",
+      "pages": 2
+    },
+    {
+      "q": "engineer",
+      "location": "Cairo",
+      "pages": 2
+    },
+    {
+      "q": "data",
+      "location": "Giza",
+      "pages": 2
+    },
+    {
+      "q": "developer",
+      "location": "Giza",
+      "pages": 2
+    },
+    {
+      "q": "data",
+      "location": "Alexandria",
+      "pages": 2
+    },
+    {
+      "q": "developer",
+      "location": "Alexandria",
+      "pages": 2
+    },
+    {
+      "q": "software",
+      "location": "New Cairo",
+      "pages": 2
+    },
+    {
+      "q": "software",
+      "location": "6th of October",
+      "pages": 2
+    }
+  ],
+  "remote_probe_queries": [
+    {
+      "q": "data engineer",
+      "location": "Remote",
+      "pages": 2
+    },
+    {
+      "q": "machine learning engineer",
+      "location": "Remote",
+      "pages": 2
+    },
+    {
+      "q": "software engineer",
+      "location": "Remote",
+      "pages": 2
+    },
+    {
+      "q": "data analyst",
+      "location": "Remote",
+      "pages": 2
+    }
+  ],
+  "remote_boards": {
+    "remotive": [
+      "https://remotive.com/api/remote-jobs?category=software-dev"
+    ],
+    "remoteok": [
+      "https://remoteok.com/api"
+    ],
+    "himalayas": [
+      "https://himalayas.app/jobs/api?limit=100"
+    ],
+    "jobicy": [
+      "https://jobicy.com/api/v2/remote-jobs?count=50&geo=anywhere",
+      "https://jobicy.com/api/v2/remote-jobs?count=50"
+    ],
+    "workingnomads": [
+      "https://workingnomads.com/api/exposed_jobs/"
+    ],
+    "weworkremotely": [
+      "https://weworkremotely.com/categories/remote-programming-jobs.rss",
+      "https://weworkremotely.com/categories/remote-full-stack-programming-jobs.rss",
+      "https://weworkremotely.com/categories/remote-back-end-programming-jobs.rss",
+      "https://weworkremotely.com/categories/remote-front-end-programming-jobs.rss",
+      "https://weworkremotely.com/categories/remote-devops-sysadmin-jobs.rss"
+    ]
+  },
+  "hn_queries": {
+    "story_search": "https://hn.algolia.com/api/v1/search_by_date?query=%22Ask%20HN%3A%20Who%20is%20hiring%22&tags=story&hitsPerPage=8",
+    "comment_search": "https://hn.algolia.com/api/v1/search?tags=comment,story_{story_id}&query=Egypt&hitsPerPage=100"
+  },
+  "fx_url": "https://open.er-api.com/v6/latest/USD",
+  "remote_pagination": {
+    "himalayas": 25,
+    "jobicy": 8,
+    "remotive": 1,
+    "remoteok": 1,
+    "workingnomads": 1,
+    "weworkremotely": 1
+  }
+}
